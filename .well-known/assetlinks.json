@@ -1,0 +1,8 @@
+[{
+      "relation": ["delegate_permission/common.handle_all_urls"],
+      "target": {
+        "namespace": "android_app",
+        "package_name": "io.github.flfuji2web.unmeidraft",
+        "sha256_cert_fingerprints": ["D8:FA:FF:42:EB:6B:24:5D:81:EB:BA:40:82:B9:E3:F2:2F:3C:FC:8E:EE:1B:D9:5B:2A:2B:41:F1:17:98:6D:A2"]
+      }
+    }]
